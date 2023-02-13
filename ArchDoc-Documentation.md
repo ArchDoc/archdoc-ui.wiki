@@ -136,7 +136,7 @@ my-cat:
   documentation: Even my cat can use this app!
 ```
 
-### Service Spec
+## Service Spec
 
 The Service Spec defines information about a component of your software system. This could be an api, frontend app, database, function, object storage bucket, etc.
 
