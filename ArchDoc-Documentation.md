@@ -19,7 +19,7 @@ users:
       ui: "Posts blog articles"
     documentation: "The admin user that posts articles."
 
-services:
+components:
   ui:
     description: "The frontend application that serves the application users"
     repository: "https://github.com/example/myblogui"
@@ -67,14 +67,14 @@ users:
     ...
 ```
 
-### `services`
+### `components`
 
 **Type**: `object`
 
 An object that defines the services that work together to allow your software system to function. Each key in the object corresponds to a `Service Spec` object, defined below.
 
 ```yaml
-services:
+components:
   ui:
     ...
   api:
@@ -136,9 +136,9 @@ my-cat:
   documentation: Even my cat can use this app!
 ```
 
-## Service Spec
+## Component Spec
 
-The Service Spec defines information about a component of your software system. This could be an api, frontend app, database, function, object storage bucket, etc.
+The Component Spec defines information about a component of your software system. This could be an api, frontend app, database, function, object storage bucket, etc.
 
 ### `description`
 
